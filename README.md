@@ -140,6 +140,13 @@ and levels stay where they were. Per-category XP is summed by the database per c
 and split up in a unit-tested class, and a `LevelUpDetector` compares levels after every change
 to raise the level up and level lost banners, without false alarms when the app opens.
 
+## AI usage
+
+XPedíció was built with the help of **Claude Code** (Anthropic's Claude). AI assisted with
+writing and refactoring code, debugging, writing unit tests, wording the documentation and
+taking the screenshots. The idea, the features and the design, the decisions, and trying out
+and checking the results are my own work.
+
 ## Building
 
 Requirements: Android Studio (recent stable), JDK 25 for the Gradle daemon (see
