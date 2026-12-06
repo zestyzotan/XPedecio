@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sadistic mode: teasing, but never profane. -->
+<resources>
+    <!-- Notification titles. -->
+    <string-array name="taunt_notification_titles">
+        <item>Hello, grandmaster of laziness!</item>
+        <item>Still here. Still waiting.</item>
+        <item>Message from the couch: that\'s enough</item>
+        <item>Level up? At this pace, next year.</item>
+        <item>Not judging. Just saying. But.</item>
+        <item>A small reminder about a whole lot of nothing</item>
+    </string-array>
+
+    <!-- Notification texts; %1$s is an unfinished habit, %2$d how many are left. -->
+    <string-array name="taunt_notifications">
+        <item>\"%1$s\" is still waiting for you. At least it\'s loyal.</item>
+        <item>%2$d habits are staring at you with sad eyes. Start with \"%1$s\", you\'re on your phone anyway.</item>
+        <item>You know what won\'t happen by itself? \"%1$s\". You know who will do it? Not the cat.</item>
+        <item>Breaking news: \"%1$s\" is still not done. The newsroom is stunned.</item>
+        <item>If procrastination were an Olympic sport, you\'d be on the podium. \"%1$s\", just saying.</item>
+        <item>XP doesn\'t grow on trees. \"%1$s\" takes about as long as you just spent scrolling.</item>
+        <item>%2$d things left for today. Yesterday\'s you is disappointed, tomorrow\'s you still has hope.</item>
+        <item>\"%1$s\"? Tomorrow, right? You said that yesterday.</item>
+        <item>Congratulations, you managed to do none of \"%1$s\" again today. Possibly a record.</item>
+        <item>Your streak is trembling. \"%1$s\" could save it. Or let it wither, your call.</item>
+        <item>Dear hero! The quest log says \"%1$s\" is still open. The dragon is having coffee.</item>
+        <item>%2$d habits to go. No rush, the sun is just setting without you.</item>
+    </string-array>
+
+    <!-- Top of Today while some are left; %1$d is how many. -->
+    <plurals name="taunt_banner_remaining">
+        <item quantity="one">%1$d habit left. Just one. A potted plant could manage that.</item>
+        <item quantity="other">%1$d habits left. Snails find this pace slow.</item>
+    </plurals>
+    <string-array name="taunt_banner_untouched">
+        <item>Not a single tick yet. Bold strategy, let\'s see if it pays off.</item>
+        <item>Nothing yet today. The couch is proud of you.</item>
+        <item>Zero ticks. At least you\'re consistent.</item>
+        <item>The list is untouched, like a museum piece. Except here you\'re supposed to do, not look.</item>
+    </string-array>
+    <string-array name="taunt_banner_some">
+        <item>You\'ve started. Slowly, like a Monday morning, but you\'ve started.</item>
+        <item>A few ticks done. Don\'t get cocky, half is still left.</item>
+        <item>Nice start. Now comes the part you always skip.</item>
+        <item>Halfway there. Statistically, this is where you give up.</item>
+    </string-array>
+    <string-array name="taunt_banner_done">
+        <item>All done. I admit, I didn\'t believe in you.</item>
+        <item>Everything ticked. Who are you, and what have you done with the lazy one?</item>
+        <item>Day complete. You\'ll mess up tomorrow anyway, but today is yours.</item>
+        <item>Done. Now you can binge-watch without guilt. Series, not habits.</item>
+    </string-array>
+    <string-array name="taunt_banner_nothing_due">
+        <item>Nothing to do today. Just how you like it.</item>
+        <item>A day off. Don\'t get used to it.</item>
+    </string-array>
+
+    <!-- When a tick is undone; %1$s is the habit. -->
+    <string-array name="taunt_uncheck">
+        <item>Undoing \"%1$s\"? At least you\'re honest. That\'s something.</item>
+        <item>\"%1$s\": never mind? Your XP is already packing its bags.</item>
+        <item>That was a misclick, right? Tell me it was a misclick.</item>
+        <item>One step forward, two steps back. Nice for dancing, less so for progress.</item>
+    </string-array>
+
+    <!-- When an XP-taking quick action is pressed; %1$s is the action, %2$s the XP. -->
+    <string-array name="taunt_bad_action">
+        <item>%1$s, %2$s XP. Well done. I mean, not really.</item>
+        <item>%1$s? You\'re collecting these nicely, just in the wrong direction. %2$s XP.</item>
+        <item>%2$s XP for \"%1$s\". Your level is waving goodbye.</item>
+        <item>%1$s, again. Your health and your level both say thanks. %2$s XP.</item>
+    </string-array>
+</resources>
