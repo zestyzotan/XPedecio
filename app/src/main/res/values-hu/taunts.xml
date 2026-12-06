@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Szadista mód: csipkelődő, de nem trágár szövegek. -->
+<resources>
+    <!-- Értesítések címe. -->
+    <string-array name="taunt_notification_titles">
+        <item>Hahó, lustaság nagymestere!</item>
+        <item>Még mindig itt vagyunk</item>
+        <item>A kanapé üzeni: elég volt</item>
+        <item>Szintlépés? Ilyen tempóban jövőre.</item>
+        <item>Csak szólok, nem ítélkezem. De.</item>
+        <item>Kis emlékeztető a nagy semmiről</item>
+    </string-array>
+
+    <!-- Értesítések szövege; %1$s egy el nem végzett szokás, %2$d a még hátralévők száma. -->
+    <string-array name="taunt_notifications">
+        <item>„%1$s” még mindig vár rád. Ő legalább hűséges.</item>
+        <item>%2$d szokás néz rád szomorú szemekkel. Kezdhetnéd ezzel: „%1$s”. Ha már úgyis telefonozol.</item>
+        <item>Tudod, mi nem fog magától megtörténni? „%1$s”. Tudod, ki fogja megcsinálni? Hát nem a macska.</item>
+        <item>Breaking news: „%1$s” még mindig nincs kipipálva. A szerkesztőség döbbenten áll.</item>
+        <item>Ha a halogatás olimpiai szám lenne, már dobogón állnál. „%1$s”, csak mondom.</item>
+        <item>Az XP nem a fán terem. „%1$s” viszont pont annyi idő, amennyit most görgetéssel töltesz.</item>
+        <item>%2$d dolog maradt mára. A tegnapi éned már csalódott, a holnapi még reménykedik.</item>
+        <item>„%1$s”? Holnap, ugye? Ezt mondtad tegnap is.</item>
+        <item>Gratulálok, ma sem lett meg ez: „%1$s”. Rekordgyanús.</item>
+        <item>A sorozatod reszket. „%1$s”, és megmentheted. Vagy hagyd elsorvadni, a te dolgod.</item>
+        <item>Kedves hős! A küldetésnapló szerint „%1$s” még nyitva. A sárkány közben kávézik.</item>
+        <item>Még %2$d szokás. Nem siettetlek, csak a nap megy le nélküled.</item>
+    </string-array>
+
+    <!-- A Mai nap tetején, ha van még hátra; %1$d a hátralévők száma. -->
+    <plurals name="taunt_banner_remaining">
+        <item quantity="one">Még %1$d szokás. Egyetlen egy. Ennyit egy cserepes virág is összehozna.</item>
+        <item quantity="other">Még %1$d szokás hátra. Ezt a tempót a csigák is lassúnak tartják.</item>
+    </plurals>
+    <string-array name="taunt_banner_untouched">
+        <item>Egy pipa sincs még. Merész stratégia, majd meglátjuk, beválik-e.</item>
+        <item>Ma még semmi. A kanapé büszke rád.</item>
+        <item>Nulla pipa. Legalább a következetesség megvan.</item>
+        <item>A lista érintetlen, mint egy múzeumi tárgy. Csak itt nem nézni kell, hanem csinálni.</item>
+    </string-array>
+    <string-array name="taunt_banner_some">
+        <item>Elindultál. Lassan, mint egy hétfő reggel, de elindultál.</item>
+        <item>Pár pipa megvan. Ne bízd el magad, a fele még hátravan.</item>
+        <item>Szép kezdés. Most jön az a rész, amit mindig kihagysz.</item>
+        <item>Félúton vagy. Statisztikailag itt szoktad feladni.</item>
+    </string-array>
+    <string-array name="taunt_banner_done">
+        <item>Mind kész. Bevallom, nem hittem benned.</item>
+        <item>Minden kipipálva. Ki vagy te, és mit tettél a lusta énemmel?</item>
+        <item>Kész a nap. Holnap úgyis elrontod, de ma legyen a tiéd.</item>
+        <item>Teljesítve. Most már nézheted bűntudat nélkül a sorozatokat. Az igaziakat.</item>
+    </string-array>
+    <string-array name="taunt_banner_nothing_due">
+        <item>Ma nincs semmi dolgod. Pont, ahogy szereted.</item>
+        <item>Szabadnap. Ne szokj hozzá.</item>
+    </string-array>
+
+    <!-- Pipa visszavonásakor; %1$s a szokás neve. -->
+    <string-array name="taunt_uncheck">
+        <item>Visszavontad ezt: „%1$s”? Legalább őszinte vagy. Ez is valami.</item>
+        <item>„%1$s”: mégsem? Az XP-d már pakolja a bőröndjét.</item>
+        <item>Ugye csak mellényúltál? Mondd, hogy csak mellényúltál.</item>
+        <item>Egy lépés előre, kettő hátra. Táncnak szép, fejlődésnek kevésbé.</item>
+    </string-array>
+
+    <!-- XP-t levonó gyors akciónál; %1$s az akció neve, %2$s az XP. -->
+    <string-array name="taunt_bad_action">
+        <item>%1$s, %2$s XP. Ügyes. Mármint nem.</item>
+        <item>%1$s? Ezt is ügyesen gyűjtöd, csak rossz irányba. %2$s XP.</item>
+        <item>%2$s XP a(z) „%1$s” miatt. A szinted integet, ahogy távolodik.</item>
+        <item>Már megint: %1$s. Az egészséged és a szinted egyaránt köszöni. %2$s XP.</item>
+    </string-array>
+</resources>
